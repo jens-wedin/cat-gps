@@ -1,0 +1,29 @@
+# firmware
+firmware/.pio/
+firmware/.vscode/
+firmware/build/
+firmware/sdkconfig.old
+firmware/.pio.nosync/
+
+# supabase
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+supabase/.env.local
+
+# app
+app/node_modules/
+app/.expo/
+app/dist/
+app/web-build/
+app/.env
+app/.env.local
+app/ios/
+app/android/
+
+# general
+.DS_Store
+*.log
+node_modules/
+.env
+.env.local

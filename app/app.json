@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "cat-gps",
+    "slug": "cat-gps",
+    "version": "0.1.0",
+    "scheme": "catgps",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.catgps.app"
+    },
+    "android": {
+      "package": "com.catgps.app",
+      "permissions": ["INTERNET"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "SUPABASE_URL_PLACEHOLDER",
+      "supabaseAnonKey": "SUPABASE_ANON_KEY_PLACEHOLDER"
+    }
+  }
+}
